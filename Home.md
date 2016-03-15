@@ -8,9 +8,19 @@ This project is the result of my thesis work to find a series of needles in incr
 * A good text editor (I like PyScripter)
 * ArcMap 10.2
 
-## Data
+## Required Data
 As a part of my thesis research, all data inputs utilized were freely available. If you'd like to study water quality in Oklahoma, then this describes exactly where to get your inputs. Any other region can be substituted if you can find the data, and then change what the script is expecting to find (in the variables.py file).
 * [OWRB Lake Shapes](http://www.owrb.ok.gov/maps/data/layers/surface_water/OWRB_Lakes.zip)
 * [OWRB BUMP Sample Sites](http://www.owrb.ok.gov/maps/data/layers/surface_water/BUMP_Lake_Sites.zip)
 * OWRB BUMP Water Quality Data: some of this is available on the [OWRB Website](http://www.owrb.ok.gov/quality/monitoring/bump/pdf_bump/Current/Lake_Sites.html), but very difficult to get. From that link, you have to select each lake, which takes you to a PDF, then select each site from the tiny map in top right, which leads you to a data viewer from which you can export, screen by screen, some of the data. There's frequently missing or wrong links in the pdf maps. Instead I recommend making an appointment with the OWRB to download directly from their database. I got the whole database (25 years) zipped in less time than it took to get one lake through the web.
 * Landsat scene dates for your area from [Glovis](http://glovis.usgs.gov/) (not EarthExplorer)
+
+## Overview
+There are 4 scripts developed originally to portion out the work. 
+### Preprocessing
+Compares the dates in the Bump WQ Data and Landsat scenes for matches within a customizable time range. The output from this script is a "scene order list" which tells you which scenes to order/download from Glovis.
+### ImageReadAndClip
+
+### CorrectClips
+
+### Recombobulator
