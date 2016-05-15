@@ -4,9 +4,9 @@
 This project is the result of my thesis work to find a series of needles in increasingly smaller haystacks. It automates the process of comparing Landsat image dates with water quality sample dates to select those to download. Once downloaded it cycles through each image and performs radiometric correction while clipping the image down to just the lake. These clipped and corrected images are then evaluated for a series of masks before sample windows are extracted around each water quality sample site's coordinates. Finally these extracts are aggregated, masks permitting, and linked back to the water quality data. The final output is ready for statistical analysis.
 
 ## Required Software:
-* Python (2.x)
-* A good text editor (I like PyScripter)
-* ArcMap 10.2
+* ArcMap 10.2 or 10.3
+* Python (2.x, which comes installed with ArcMap)
+* A good text editor (I like [PyScripter](https://sourceforge.net/projects/pyscripter/))
 
 ## Required Data
 As a part of my thesis research, all data inputs utilized were freely available. If you'd like to study water quality in Oklahoma, then this describes exactly where to get your inputs. Any other region can be substituted if you can find the data, and then change what the script is expecting to find (in the variables.py file).
