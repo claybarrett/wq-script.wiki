@@ -13,10 +13,10 @@ As a part of my thesis research, all data inputs utilized were freely available.
 * [OWRB Lake Shapes](http://www.owrb.ok.gov/maps/data/layers/surface_water/OWRB_Lakes.zip)
 * [OWRB BUMP Sample Sites](http://www.owrb.ok.gov/maps/data/layers/surface_water/BUMP_Lake_Sites.zip)
 * OWRB BUMP Water Quality Data: some of this is available on the [OWRB Website](http://www.owrb.ok.gov/quality/monitoring/bump/pdf_bump/Current/Lake_Sites.html), but very difficult to get. From that link, you have to select each lake, which takes you to a PDF, then select each site from the tiny map in top right, which leads you to a data viewer from which you can export, screen by screen, some of the data. There's frequently missing or wrong links in the pdf maps. Instead I recommend making an appointment with the OWRB to download directly from their database. I got the whole database (25 years) zipped in less time than it took to get one lake through the web.
-* Landsat scene dates for your area from [Glovis](http://glovis.usgs.gov/) (not EarthExplorer)
+* Landsat scene dates for your area from [GloVis](http://glovis.usgs.gov/) (not EarthExplorer)
 
 ## Overview
-There are 4 scripts developed originally to portion out the work. It works sequentially, processing every image in each task before moving on to the next task.
+There are 4 scripts developed originally to portion out the work. It works sequentially, processing every image in each task before moving on to the next task. This means if you would like to reprocess data with different parameters, you can easily (just move your results to another location so it doesn't overwrite them). Additionally, almost all variables are contained within the variables.py file, making customization of parameters simple.
 ### Preprocessing
 Compares the dates in the Bump WQ Data and Landsat scenes for matches within a customizable time range. The output from this script is a "scene order list" which tells you which scenes to order/download from Glovis.
 ### ImageReadAndClip
