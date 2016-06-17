@@ -2,7 +2,7 @@
 This script reads a list of scenes and prepares each scene for processing by generating some shapefiles for processing, reading the metadata files, and extracting just the lake area of interest from the scene.
 
 ## Required Data
-NOTE: The previous script, Preprocessing, is not required to run the rest of the scripts. However, you will have to provide your own master list/Scene Image List of images for processing as an input for this script.
+NOTE: The previous script, Preprocessing, is not required to run the rest of the scripts. However, you will have to provide your own master list/Scene Image List of images for processing as an input for this script. Also, that list was designed to be a guide for which scenes need downloaded from GloVis. You can always download scenes you want processed, and then make the list if you prefer (see sample format below).
 
 * The Scene Image List (default named Scene Order List.csv) is a list of SCENE CODEs, SITE IDs, SITE NAMEs, SCENE NAMEs, and SCENE DATEs which will be processed. 
 Example:
