@@ -21,6 +21,7 @@ A brief outline of what tasks this script performs.
 * Create Lake Boxes - cycles through each scene and clips out a generic box around the lake shapefile (using arcpy.MinimumBoundingGeometry_management). If these exist, they are not remade.
 * Create Point Files - cycles through each lake selected and creates a shapefile with all its water sample site coordinates.
 * Read Metadata - for each lake selected, find and read the relevant metadata into a dictionary
+* Get DNmin value - for each scene, scan for the lowest pixel value with 100 occurances
 * Clip Scenes - each selected scene is clipped (using arcpy.Clip_management) using the Lake Boxes
 * Make Pickle - the metadata dictionary is saved as a pickle, which is a Python format for saving variables. This saves time saving and reading this variable in between scripts. 
 
@@ -29,4 +30,4 @@ The first outputs are stored in the Inputs directory, since they can be reused f
 * Lake Boxes 
 * Point Files
 * CLIPPED
-* metadata.pickle
+* metadata.pickle with DNmin
