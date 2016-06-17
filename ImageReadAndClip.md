@@ -1,8 +1,8 @@
 # About
-This script reads a list of scenes and prepares each scene for processing by reading the metadata and extracting just the lake area of interest from the scene.
+This script reads a list of scenes and prepares each scene for processing by generating some shapefiles for processing, reading the metadata files, and extracting just the lake area of interest from the scene.
 
 ## Required Data
-NOTE: The previous script, Preprocessing, is not required to run the rest of the scripts. However, you will have to provide your own "master list" of images for processing as an input for this script.
+NOTE: The previous script, Preprocessing, is not required to run the rest of the scripts. However, you will have to provide your own master list/Scene Image List of images for processing as an input for this script.
 
 * The Scene Image List (default named Scene Order List.csv) is a list of SCENE CODEs, SITE IDs, SITE NAMEs, SCENE NAMEs, and SCENE DATEs which will be processed. 
 Example:
@@ -17,13 +17,16 @@ Code	Site ID	Site Name	Scene Name	Scene Date
 
 ## Overview
 A brief outline of what tasks this script performs.
-* read master list
-* boxes
-* points
-* read metadata
-* make pickle
+* Read Scene Image List - uses the unique identifiers SCENEID and LAKEID to select images and lakes for processing
+* Create Lake Boxes - cycles through each scene and clips out a generic box around the lake shapefile (using arcpy.MinimumBoundingGeometry_management). If these exist, they are not remade.
+* Create Point Files - cycles through each lake selected and creates a shapefile with all its water sample site coordinates.
+* Read Metadata - for each lake selected, find and read the relevant metadata into a dictionary
+* Clip Scenes - each selected scene is clipped (using arcpy.Clip_management) using the Lake Boxes
+* Make Pickle - the metadata dictionary is saved as a pickle, which is a Python format for saving variables. This saves time saving and reading this variable in between scripts. 
 
 ## Outputs
-* Boxes
-* point file
-* Metadata.pickle
+The first outputs are stored in the Inputs directory, since they can be reused for subsequent script runs. The clipped scenes are given their own directory. The metadata.pickle file is stored within the clipped scene directory.
+* Lake Boxes 
+* Point Files
+* CLIPPED
+* metadata.pickle
