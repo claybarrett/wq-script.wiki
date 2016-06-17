@@ -1,5 +1,5 @@
 # About
-This script is the bulk of the image processing. Rather than rely on a list of work to be done, this script attempts to process all folders found within the input directory.
+This script is the bulk of the image processing. Rather than rely on a list of work to be done, this script attempts to process all folders found within the input directory. The output of this script is a basic listing of the extracted data values, without any logic applied to remove undesired data.
 
 # Required Data
 * metadata.pickle
