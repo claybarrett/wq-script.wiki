@@ -3,7 +3,7 @@ This script is the bulk of the image processing. Rather than rely on a list of w
 
 # Required Data
 * metadata.pickle
-* Solar Distance File (d.xcl)
+* Solar Distance File (d.xcl is provided in this package)
 * CLIPPED folder, containing the output from ImageReadAndClip.py
 
 # Overview
