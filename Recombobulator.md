@@ -1,5 +1,5 @@
 # About
-This script takes the aggregated selected masked processed lake image data values and filters out those failing the mask tests or containing all 0 values. It then these results back together with the original water quality data values. The output of this script is ready for statistical analysis.
+This script takes the aggregated selected masked processed lake image data values and filters out those failing the mask tests or containing all 0 values. It then matches these results back together with the original water quality data values. The output of this script is ready for statistical analysis.
 
 # Required Data
 * Scene Image List
@@ -16,4 +16,5 @@ This script takes the aggregated selected masked processed lake image data value
 * Writes output file
 
 # Output
-The output of this script is the final output for the WQ Script.
+The output of this script is the final output for the WQ Script. 
+* recombobulated.csv is contained within the EXTRACTS directory
