@@ -7,6 +7,7 @@ Code is never done. Here's a prioritized list of planned improvements:
 ## Should get to eventually
 * Custom array count function (instead of ArcMap's RAT)
 * Clean up cloud_mask
+
 LS8 support
 * The bands are different than LS5/7, so detecting and processing will need changed
 * Images come corrected, can we uncorrect them and then use COST/COSTDOS to compare with LS5/7 images (unless there's literature to support the corrected LS8 images are equivalent)
