@@ -13,7 +13,7 @@ DOWNLOADABLE	ON_DEMAND	Landsat Scene Identifier	Sensor Mode	Station Identifier	D
 1	N	LE70260352003121EDC00	N/A	EDC	DAY	26	35	5/1/2003
 1	N	LE70260352003105EDC00	N/A	EDC	DAY	26	35	4/15/2003
 
-How to:
+### How to:
 
 1. Define your Area of Interest (I like to get visual and then click Use Map)
 1. Narrow your Date Range if applicable to when you have Water Quality Data samples
