@@ -1,7 +1,7 @@
-# How to use WQ Script Tools
+In order to use WQ Script Tools, you need the [required software](https://github.com/claybarrett/wq-script/wiki#required-software) installed and the [required data](https://github.com/claybarrett/wq-script/wiki#required-data) put in the right place. Then either call the scripts from the command line, or open them in your IDE and run them from there.
 
 ## About
-This project is the result of my thesis work to find a series of needles in increasingly smaller haystacks. It automates the process of comparing Landsat image dates with water quality sample dates to select those to download. Once downloaded it cycles through each image and performs radiometric correction while clipping the image down to just the lake. These clipped and corrected images are then evaluated for a series of masks before sample windows are extracted around each water quality sample site's coordinates. Finally these extracts are aggregated, masks permitting, and linked back to the water quality data. The final output is ready for statistical analysis.
+This project is the result of my thesis work to find a series of needles in various haystacks. It automates the process of comparing Landsat image dates with water quality sample dates to select those to download. Once downloaded it cycles through each image and performs radiometric correction while clipping the image down to just the lake. These clipped and corrected images are then evaluated for a series of masks before sample windows are extracted around each water quality sample site's coordinates. Finally these extracts are aggregated, masks permitting, and linked back to the water quality data. The final output is ready for statistical analysis.
 
 ## Required Software:
 * ArcMap 10.2 or 10.3
