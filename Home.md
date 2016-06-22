@@ -17,11 +17,11 @@ As a part of my [thesis research](http://www.mdpi.com/2073-4441/8/6/257), all da
 
 ## Overview
 There are 4 scripts developed originally to portion out the work. It works sequentially, processing every image in each task before moving on to the next task. This means if you would like to reprocess data with different parameters, you can easily (just move your results to another location so it doesn't overwrite them). Additionally, almost all variables are contained within the variables.py file, making customization of parameters simple.
-### Preprocessing
+### [Preprocessing](https://github.com/claybarrett/wq-script/wiki/Preprocessing)
 Compares the dates in the Bump WQ Data and Landsat scenes for matches within a customizable time range. The output from this script is a "scene order list" which tells you which scenes to order/download from Glovis.
-### ImageReadAndClip
+### [ImageReadAndClip](https://github.com/claybarrett/wq-script/wiki/ImageReadAndClip)
 Here the list of images to work on and some prerequisite data are generated. Starting from the "scene order list", it makes a list of LS images to seek out. It then makes a rough box polygon to clip out each lake with, a shapefile with all the WQ sample points, and seeks out and reads the LS metadata file. If all of those things are achieved, each image with matched BUMP sample events will have those lakes clipped out of the image.
-### CorrectClips
+### [CorrectClips](https://github.com/claybarrett/wq-script/wiki/CorrectClips)
 With the data needed to correct images collected and the LS images cut down to a manageable size, the image processing begins. Each image is converted from DN to Radiance to Reflectance (except for the thermal band), and then atmospherically corrected. NDWI and Cloud masks are calculated before values are selected from sample windows around each BUMP sample site. These are then aggregated into a single result file.
-### Recombobulator
+### [Recombobulator](https://github.com/claybarrett/wq-script/wiki/Recombobulator)
 This script puts the aggregated result from the processed LS files back together with the BUMP Water Quality data. The final result is ready for statistical analysis.
