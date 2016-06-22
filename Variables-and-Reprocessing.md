@@ -1,3 +1,5 @@
+The design of the scripts allow user customization through variables and reduced processing time by reprocessing using intermediary outputs.
+
 # Variables
 
 Almost all methods for selecting data are programmed as variables, in the standalone `variables.py` file. This means that the user can customize the scripts to fit their own data inputs as well as configure a few key functions to compare the results and tailor the scripts for their region.
